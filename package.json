@@ -1,5 +1,5 @@
 {
-  "name": "memorymesh",
+  "name": "@iflow-mcp/memorymesh",
   "version": "0.2.8",
   "description": "An MCP server that uses a knowledge graph to store and recall structured memory for AI models",
   "license": "MIT",
